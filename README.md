@@ -11,3 +11,6 @@
 
 
 업데이트: INFO 섹션은 기존 aboutme처럼 별(★) 말머리 리스트로 표시되며, 편집 화면에서 항목을 무제한으로 추가/삭제/순서 변경할 수 있습니다.
+
+
+Latest design update: INFO's existing SVG title is reduced and aligned to the left, leaving intentional whitespace on the right (similar to the large Xx / ETC. title blocks). The INFO star list remains unlimited and editable.
