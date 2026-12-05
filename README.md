@@ -14,3 +14,9 @@
 
 
 Latest design update: INFO's existing SVG title is reduced and aligned to the left, leaving intentional whitespace on the right (similar to the large Xx / ETC. title blocks). The INFO star list remains unlimited and editable.
+
+
+V4 layout correction: INFO and ETC use the same full-width SVG canvas and identical summary/card dimensions. Only the INFO lettering is scaled down within its existing SVG canvas and aligned left, leaving whitespace on the right. Unlimited star-bullet INFO editing remains unchanged.
+
+
+V5 typography correction: INFO's vector glyph scale now matches ETC.'s exact glyph scale (0.0561523), while both headers keep the same 320×145 SVG canvas and the same card dimensions. The natural shorter word width leaves whitespace on the right; no separate font-size reduction is applied.
